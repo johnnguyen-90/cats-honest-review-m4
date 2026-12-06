@@ -1,14 +1,14 @@
-// One Line Only: Your Cat's Honest Review of You — station M4 entry.
-// The cat files its review of the human it lives with: the food service is
-// punctual, the doors are an ongoing insult, and the warm laptop it sleeps
-// on keeps getting typed on. The twist the whole line leans on: the cat
-// does not sit on the laptop to spite the human — it sits on it out of
-// pity, so the poor creature finally stops working and rests.
+// One Line Only: Your Cat's Honest Review of You — station M4 entry, v2.
+// v1 listed three grievances and a pity twist; v2 is built around ONE
+// concrete feline detail doing the work (criterion 3): the 3 a.m. zoomies
+// across the human's face. The twist: the human locks every door, so the
+// cat's revenge zoomies are misread as affection — "he calls it love" —
+// and the cat gets paid in treats for them. The cat trained the human.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 export const ENTRY_LINE =
-  "Two stars. He feeds me at six, shuts every door like I owe rent, then types all day on my bed. I sit on it so he rests.";
+  "Two stars: he locks the doors, so at 3 a.m. I run the zoomies across his face, he calls it love and pays in treats.";
 
 export function outputDir(): string {
   return process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
